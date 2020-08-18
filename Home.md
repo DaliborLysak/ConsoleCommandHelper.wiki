@@ -16,24 +16,24 @@ If there is file witch match command it will be used and write to console. Other
 Known commands and synonyms:
 
 ### About - File: About.txt
-ABOUT
--ABOUT
---ABOUT
+* ABOUT
+* -ABOUT
+* --ABOUT
 
 ### Help - File: Help.txt
-HELP
--HELP
---HELP
-?
--?
---?
+* HELP
+* -HELP
+* --HELP
+* ?
+* -?
+* --?
 
 ### Test  - File: Test.txt
-TEST
--TEST
---TEST
+* TEST
+* -TEST
+* --TEST
 
 ### Test  - File: ReadMe.txt
-README
--README
---README
+* README
+* -README
+* --README
