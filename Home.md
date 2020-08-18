@@ -33,7 +33,7 @@ Known commands and synonyms:
 * -TEST
 * --TEST
 
-### Test  - File: ReadMe.txt
+### ReadMe - File: ReadMe.txt
 * README
 * -README
 * --README
