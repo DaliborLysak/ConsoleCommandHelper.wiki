@@ -37,3 +37,9 @@ Known commands and synonyms:
 * README
 * -README
 * --README
+
+## Licence:
+MIT
+
+## Download
+NuGet from https://www.nuget.org/packages/Console.Command.Helper/1.0.0
