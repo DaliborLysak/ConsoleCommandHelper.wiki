@@ -38,8 +38,8 @@ Known commands and synonyms:
 * -README
 * --README
 
-## Licence:
+## Licence
 MIT
 
 ## Download
-NuGet from https://www.nuget.org/packages/Console.Command.Helper/1.0.0
+Download as NuGet from https://www.nuget.org/packages/Console.Command.Helper/1.0.0
